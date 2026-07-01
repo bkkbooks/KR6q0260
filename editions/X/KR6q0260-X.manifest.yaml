@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6q0260/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0260/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古尊宿語錄目錄
+  identifiers:
+    krp: KR6q0260
+    cbeta: X68n1314
+    cbeta_old_id: X68n1314
+    authorityid: CA0001186
+    json_key: X1314
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X68/X68n1314.xml
+    old_id: X68n1314
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0260_000-X.yaml, hash: 'sha256:58d95e556410615c235ab3a9307e2693cd8872274409c4afdc35ae40a2745134'}
+  - {seq: 1, filename: KR6q0260_001-X.yaml, hash: 'sha256:5d6909e7b395ee4d7bec7888578d440e8a65cb1bccae1be6a0490b31bbbc95a4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0260_000-X.markers.yaml, hash: 'sha256:c2ba1c5f41189ecf829872b0c5246cea90f23bf452661b79066b6187946c8236'}
+  - {seq: 1, role: markers, filename: assets/KR6q0260_001-X.markers.yaml, hash: 'sha256:27f93f8ad99499977b3e82829db0eb6998ca06daac529a1b8ef952c6ddf77721'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0260_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 522
+  label: 今刊古尊宿語錄目錄
+  type: juan
+  level: 1
+hash: sha256:dfabbec228c6e4eaee26f078ccae2a59b2bebf9010b6817d18f7276fafe7abe7
