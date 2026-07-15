@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0260/v1
 canonical_location: https://kanripo.org/bkk/KR6q0260/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 古尊宿語錄目錄
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6q0260_000.yaml, hash: 'sha256:58d95e556410615c235ab3a9307e2693cd8872274409c4afdc35ae40a2745134'}
-  - {seq: 1, filename: KR6q0260_001.yaml, hash: 'sha256:5d6909e7b395ee4d7bec7888578d440e8a65cb1bccae1be6a0490b31bbbc95a4'}
+  - {seq: 1, filename: KR6q0260_001.yaml, hash: 'sha256:f52b77e1d7d0f0cbddfa3d534b1d3b46961ac513167b18690eac87dd263343a2'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0260_000.markers.yaml, hash: 'sha256:73e47ed9178c2f0b12eee9902a3c0a5f27a84ecac9d9285b6b59cf826561b5c7'}
-  - {seq: 1, role: markers, filename: assets/KR6q0260_001.markers.yaml, hash: 'sha256:0c99592cbef4b805ff22e3c16e99796e9549d1e1cbca40a5deab0fa090627149'}
+  - {seq: 1, role: markers, filename: assets/KR6q0260_001.markers.yaml, hash: 'sha256:c360877690c388488939e5423396544275139cc46e4c933eabd4a28f0b719b49'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 今刊古尊宿語錄目錄
   type: juan
   level: 1
-hash: sha256:bfe27e21019f08698d6ac4d364608acc1843a7b762c6d9c8b67f41eedfe665ed
+hash: sha256:0ab682cf90a1b798050833c995b9145a56a0b3baeacbde3162c50f83459280d1
 editions:
 - short: X
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
